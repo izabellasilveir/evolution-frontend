@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "image": "https://m.media-amazon.com/images/I/61edl5QGq4L._AC_SX679_.jpg",
+    "name": "Controle de Xbox",
+    "price": 290,
+    "category": "Setup",
+    "subCategory": "Controles"
+  },
+  {
+    "id": "2",
+    "image": "https://m.media-amazon.com/images/I/71b5F+L3ukL._AC_SX679_.jpg",
+    "name": "Teclado Mecânico Gamer 75%",
+    "price": 322.79,
+    "category": "Setup",
+    "subCategory": "Teclados"
+  },
+  {
+    "id": "3",
+    "image": "https://m.media-amazon.com/images/I/61KVUJIt-oL._AC_SX679_.jpg",
+    "name": "Caneca Geek Nerd No Coffee No Forcee",
+    "price": 20,
+    "category": "Filmes",
+    "subCategory": "Xícara"
+  },
+  {
+    "id": "4",
+    "image": "https://m.media-amazon.com/images/I/71j8I-Q2fhL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "name": "Kit 2 Jogos Tabuleiro Stop Roda de Letras e Pedrinhas Magnéticas",
+    "price": 20,
+    "category": "Tabuleiros",
+    "subCategory": "Tabuleiro"
+  },  
+  {
+    "id": "5",
+    "image": "https://m.media-amazon.com/images/I/71j8I-Q2fhL._AC_SX679_.jpg",
+    "name": "POP Funko Bitty Pacote com 4: Vingadores - Yelena/CPT América/Johnny Storm",
+    "price": 154,
+    "category": "Colecionáveis",
+    "subCategory": "Bonecos"
+  },
+  {
+    "id": "6",
+    "image": "https://m.media-amazon.com/images/I/51DseMghm7L._AC_SX679_.jpg",
+    "name": "DRAGON BALL HISTORY BOX BULMA FIG",
+    "price": 311.06,
+    "category": "Colecionáveis",
+    "subCategory": "Bonecos"
+  }
+]
