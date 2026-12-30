@@ -86,7 +86,7 @@ h3 { font-weight: 500; font-size: 20px; line-height: 28px; }
   padding-inline: var(--page);
 }
 
-nav {
+.navegador {
     display: flex;
     align-items: center;      /* Centraliza verticalmente */
     justify-content: center;  /* Centraliza horizontalmente */
